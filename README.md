@@ -77,6 +77,9 @@ This repository is a comprehensive directory of **Go-To-Market (GTM) tools**, **
 - **[Huginn](https://github.com/huginn/huginn)** 🦅  
   *Personal Automation Agents.* Monitor signals and trigger GTM actions based on external events.
 
+- **[GMapsScraper](https://github.com/gmapsscraper/gmapsscraper)** 🗺️  
+  *Google Maps lead extractor.* Open-source Chrome extension plus REST API and MCP server for local business names, phones, emails, and ratings.
+
 ---
 
 ## 📈 Star History
