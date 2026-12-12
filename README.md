@@ -52,6 +52,7 @@ This repository is a comprehensive directory of **Go-To-Market (GTM) tools**, **
 | **[SuperAGI](https://superagi.com/)** 🦾 | **Agentic Infrastructure** for building custom GTM and sales agents. | **$29.7M** / ~$10M | **Starter:** $12/mo | **100 credits/mo** |
 | **[GTM Engine](https://gtmengine.com/)** ⚙️ | **Execution Platform** for optimizing go-to-market strategies with AI. | **$2.5M** / ~$2M | **Launch:** $149/mo | **1,000 credits** |
 | **[Elentaria](https://elentaria.com/)** ⚡ | **GTM Orchestration** focused on lead routing and revenue personalization. | **Early Stage** / ~$1-5M | **Audit:** $190 | No Free Tier |
+| **[Lead Scorer](https://lead-scorer.com/mcp-server)** | Connects an AI agent to a shared CRM to monitor market conversations, schedule approved LinkedIn posts, qualify prospects, and track opportunities through close. | Undisclosed | Subscription and usage credits | [Free CRM programme](https://lead-scorer.com/50-free-leads) |
 
 ---
 
