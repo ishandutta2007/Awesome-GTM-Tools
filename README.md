@@ -52,6 +52,7 @@ This repository is a comprehensive directory of **Go-To-Market (GTM) tools**, **
 | **[SuperAGI](https://superagi.com/)** 🦾 | **Agentic Infrastructure** for building custom GTM and sales agents. | **$29.7M** / ~$10M | **Starter:** $12/mo | **100 credits/mo** |
 | **[GTM Engine](https://gtmengine.com/)** ⚙️ | **Execution Platform** for optimizing go-to-market strategies with AI. | **$2.5M** / ~$2M | **Launch:** $149/mo | **1,000 credits** |
 | **[Elentaria](https://elentaria.com/)** ⚡ | **GTM Orchestration** focused on lead routing and revenue personalization. | **Early Stage** / ~$1-5M | **Audit:** $190 | No Free Tier |
+| **[Graviola](https://graviola.dev/product)** 🍈 | A Heuv Technologies workspace for professional people search and available work-contact data in recruiting and B2B prospecting; agents can use its MCP and REST APIs. | Not publicly disclosed | Pro: $40/workspace/month or $348/year ($29/month equivalent) | Free: $0; 20 searches/day and 100 work emails/month |
 
 ---
 
